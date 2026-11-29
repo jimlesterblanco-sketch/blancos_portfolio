@@ -9,7 +9,7 @@ const PROFILE = {
   bio: 'I craft fast, accessible, and refined web applications with Next.js, TypeScript, and modern cloud architecture.',
   location: 'Davao City, Philippines',
   email: 'jimlester.blanco@hcdc.edu.ph',
-  github: 'https://github.com',
+  github: 'https://github.com/jimlesterblanco-sketch',
   linkedin: 'https://linkedin.com',
   avatarUrl: '/profile.jpg', // Place your portrait in `public/profile.jpg`
   resumeUrl: '/resume.pdf',  // Place your PDF in `public/resume.pdf`
@@ -22,7 +22,7 @@ const PROJECTS = [
       'Real-time SaaS dashboard tracking user retention and revenue metrics with sub-second query speeds.',
     tech: ['Next.js', 'TypeScript', 'Tailwind', 'PostgreSQL'],
     liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com',
+    repoUrl: 'https://github.com/jimlesterblanco-sketch/pulse-analytics',
   },
   {
     title: 'DevFlow CLI',
