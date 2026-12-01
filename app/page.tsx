@@ -10,7 +10,7 @@ const PROFILE = {
   location: 'Davao City, Philippines',
   email: 'jimlester.blanco@hcdc.edu.ph',
   github: 'https://github.com/jimlesterblanco-sketch',
-  linkedin: 'https://linkedin.com',
+  linkedin: 'https://www.linkedin.com/in/jim-lester-blanco-108b39452',
   avatarUrl: '/profile.jpg', // Place your portrait in `public/profile.jpg`
   resumeUrl: '/resume.pdf',  // Place your PDF in `public/resume.pdf`
 };
