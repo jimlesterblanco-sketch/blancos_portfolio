@@ -265,14 +265,27 @@ export default function Portfolio() {
           </nav>
 
           <button
-            type="button"
-            onClick={() => setTheme(isDark ? 'light' : 'dark')}
-            aria-label="Toggle theme"
-            className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-all duration-300 active:scale-95 ${glassPill}`}
-          >
-            <span>{isDark ? '☀️' : '🌙'}</span>
-            <span>{isDark ? 'Light' : 'Dark'}</span>
-          </button>
+  onClick={button => setTheme(isDark ? 'light' : 'dark')}
+  aria-label="Toggle color theme"
+  className="relative inline-flex h-8 w-14 items-center rounded-full border border-black/10 bg-white/40 p-1 backdrop-blur-md transition-colors duration-300 dark:border-white/15 dark:bg-white/10"
+>
+  <span
+    className={`flex h-6 w-6 transform items-center justify-center rounded-full bg-white text-slate-800 shadow-sm transition-transform duration-300 dark:bg-slate-900 dark:text-slate-100 ${
+      isDark ? "translate-x-6" : "translate-x-0"
+    }`}
+  >
+    {isDark ? (
+      <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+      </svg>
+    ) : (
+      <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+      </svg>
+    )}
+  </span>
+</button>
         </div>
       </header>
 
